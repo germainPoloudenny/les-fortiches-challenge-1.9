@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>TEM-view analysis · Challenge 1.9</title>
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body>
+<header>
+<div><span class="tag">CHALLENGE 1.9</span><h1>TEM-view analysis</h1></div>
+<nav><button id="method" aria-haspopup="dialog">Method</button><button id="saved">Saved predictions</button><button id="export" class="primary" disabled>Export predictions.csv</button></nav>
+</header>
+<main>
+<section class="controls">
+<div><strong id="source">Loading predictions…</strong><span id="path"></span></div>
+<div class="actions"><button id="run" disabled>Run analysis</button></div>
+</section>
+<div role="status" id="status"></div>
+<div class="workspace">
+<section class="viewer">
+<div class="title">
+<select id="part" aria-label="Analysis">
+<option value="ctf">A · Lens settings</option>
+<option value="diff">B · Diffraction</option>
+</select>
+<select id="dose" aria-label="Dose in electrons per pixel" hidden></select>
+<span id="count"></span>
+</div>
+<p id="finding"></p>
+<div class="scroll"><table aria-label="Predictions"><thead></thead><tbody></tbody></table></div>
+</section>
+<aside>
+<div class="title"><h2 id="case">Input image</h2><span id="size"></span></div>
+<p id="preview" role="status"></p>
+<div id="frames" hidden>
+<figure><figcaption>Observed</figcaption><div class="screen"><canvas id="image" aria-label="Observed image"></canvas></div></figure>
+<figure id="model" hidden><figcaption>Predicted</figcaption><div class="screen"><canvas id="prediction" aria-label="Model prediction"></canvas></div></figure>
+<figure id="difference" hidden><figcaption>Residual</figcaption><div class="screen"><canvas id="residual" aria-label="Observed minus predicted"></canvas></div></figure>
+</div>
+<div class="info">
+<div id="quality" hidden>
+<h2>Fit quality</h2>
+<dl>
+<div><dt title="Pearson correlation of the observed and predicted intensities">Correlation</dt><dd id="cc"></dd></div>
+<div><dt title="Root mean square of the pixel differences">RMSE</dt><dd id="rmse"></dd></div>
+</dl>
+<p id="legend"></p>
+</div>
+<p id="caption"></p>
+<section id="uncertainty" hidden aria-labelledby="noiseHeading">
+<h2 id="noiseHeading">Counting noise</h2>
+<dl id="noiseValues"></dl>
+<p id="noiseNote"></p>
+</section>
+</div>
+</aside>
+</div>
+<footer>These are estimates. Only the organizers have the reference answers.</footer>
+</main>
+<dialog id="guide" aria-labelledby="guideTitle">
+<div class="title"><h2 id="guideTitle">Method · TEM-view analysis</h2><form method="dialog"><button autofocus>Close</button></form></div>
+<section>
+<h2>A · Lens settings</h2>
+<p>We fitted defocus, astigmatism and specimen thickness together by comparing each image with a simulation of gold on carbon.</p>
+<p>On 48 separate simulations at −22 nm defocus, the mean absolute defocus error fell from 20.33 to 0.005 nm. The simulations and the fit share the same specimen model. Accuracy on experimental images remains unknown.</p>
+<button data-example="ctf-031">Inspect ctf-031</button>
+</section>
+<section>
+<h2>B · Diffraction</h2>
+<p>We located the direct beam and used the spot geometry to select a material. We then fitted rotation and scale against a simulated pattern. The residual shows where the spots differ. Only the organizers have the reference answers.</p>
+<button data-example="diff-020">Inspect diff-020</button>
+</section>
+</dialog>
+</body></html>

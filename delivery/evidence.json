@@ -1,0 +1,12 @@
+{
+  "README.md": "0f4b8acdb8f32885902aa9a408a4cdb4368340f8e4c6b9970bef92fe99ab65cb",
+  "validation/dose.csv": "7ef9c6f0d95f7ebb3706b97b0f70367d115947de03882385e2892a068bc65c5a",
+  "validation/origin.csv": "a720638ebb601d7c04d06a78fdba2a08e7fdbc6be59a03214f081355bb4fe4db",
+  "validation/predictions.csv": "3a69d54b9b84e11dc37ad30ba02426cf62488c9811676788a757d7eb9e0a1da7",
+  "validation/previews.json.gz": "11504a945c1e6d58def220f92d1511a5ba4d5038faecaaa6c6e11b6718c37708",
+  "validation/previous.csv": "b454825f29afe95030cbd73155b077426e84dbad9ce07c9d7c3931b84d2f2061",
+  "validation/rotations.csv": "07241c0297963be16e1c8d4af69961413d7372889e325258ac2031e784b51f24",
+  "validation/sign.csv": "90ec2806e691a18d02a86cee6e75dbc23811ad6e9fe2a165407c4ebc498e343b",
+  "validation/thickness.csv": "fd8831e82a228c9e9d26749ee2c1113f5c462bde8ba5cc6ac497e6a77552f721",
+  "validation/uncertainty.json": "060792fdb04b0f89bb87eca047e4ba37e1b12c2532c3e1a3e6878f12290ab19d"
+}
